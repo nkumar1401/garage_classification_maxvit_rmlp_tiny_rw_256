@@ -128,7 +128,7 @@ st.markdown("""
 
 # --- SIDEBAR ---
 with st.sidebar:
-    st.image("gemini_generated_image_nnumr1nnumr1nnum.png", use_container_width=True)
+    st.image("Gemini_Generated_Image_nnumr1nnumr1nnum.png", use_container_width=True)
     st.markdown("### About")
     st.info(
         """

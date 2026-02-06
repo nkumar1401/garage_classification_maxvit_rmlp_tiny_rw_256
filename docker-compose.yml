@@ -1,0 +1,13 @@
+version: "3.9"
+
+services:
+  recycle_vision:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    container_name: recycle_vision_vit
+    volumes:
+      - .:/app
+    ports:
+      - "8501:8501"
+    command: streamlit run app.py --server.address=0.0.0.0 --server.port=8501
